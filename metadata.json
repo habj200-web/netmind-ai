@@ -1,0 +1,8 @@
+{
+  "name": "NetMind AI",
+  "description": "NetMind AI — Intelligent Network Management Platform for real-time read-only MikroTik network monitoring, subscriber and VLAN visibility, and AI diagnostics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
